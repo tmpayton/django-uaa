@@ -7,6 +7,10 @@ to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased][unreleased]
 
+## [2.1.7][] - 2026-03-25
+
+* Update Django dependency to `>=4.0,<6.0`
+
 ## [2.1.6][] - 2025-05-24
 
 * Update Django dependency to `>=4.0,<5.2`
